@@ -1,0 +1,26 @@
+# Dane z Kaggle / duże pliki
+ml-25m/
+archive.zip
+
+# Pliki z hasłami
+.env
+db/.env
+*.env
+
+# Docker
+**/pgdata
+**/mysqldata
+**/docker-volume/
+*.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.user
+
+# .NET (na przyszłość)
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
